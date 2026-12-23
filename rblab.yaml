@@ -1,0 +1,22 @@
+# Cadastro na plataforma RbLab. Ligações e tags aparecem em https://lab.rodolfodebonis.com.br
+version: 1
+system:
+  name: spooliq
+  title: SpoolIQ
+  description: Preço de impressões 3D.
+components:
+  - name: spooliq-api
+    title: SpoolIQ API
+    description: Calcula o preço de impressões 3D e guarda materiais e pacotes.
+    type: service
+    role: API
+    namespace: spooliq
+    tags: [go, postgres, redis]
+    provides:
+      - name: spooliq-api
+        title: SpoolIQ API
+        spec: docs/swagger.yaml
+    uses: [keycloak, cdn]
+    links:
+      - title: Documentação da API
+        url: https://api.spooliq.com/v1/docs/index.html

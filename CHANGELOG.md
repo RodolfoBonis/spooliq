@@ -1,5 +1,13 @@
 # Changelog
 
+## v2.23.1 - 2026-12-26
+
+### Changes
+- chore: bump version to 2.23.1 (799c97b)
+- ci: push images to AWS without stored keys (#140) (8b576fc)
+- docs(rblab): register in the platform catalog [skip ci] (5b3e0d0)
+
+
 ## v2.23.0 - 2026-11-11
 
 ### Changes
